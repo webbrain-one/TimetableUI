@@ -1,3 +1,5 @@
+
+
 # TimetableUI
 [![](https://jitpack.io/v/yaoandy107/TimetableUI.svg)](https://jitpack.io/#yaoandy107/TimetableUI)
 [![GitHub license](https://img.shields.io/badge/license-Apache%20License%202.0-blue.svg?style=flat)](http://www.apache.org/licenses/LICENSE-2.0)
@@ -75,6 +77,7 @@ public class MainActivity extends AppCompatActivity {
 #### setCourseTime
 Set the course time in order of Monday to Sunday.
 For example, `courseInfo1` is at the first and second period on Monday, also the fourth on Wednesday.
+The letters `A`, `B`, `C`, and `D` are treated as periods 10 to 13.
 
 ### Add OnClickListner for course block
 If you want to add OnClickListner for course blocks, you just need to add the listener like:
